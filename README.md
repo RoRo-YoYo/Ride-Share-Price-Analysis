@@ -1,6 +1,6 @@
 # 🚕 Ride-Share Price Surge Analysis
 
-**Author:** Rocelyn Young  
+**Author:** Rocelyn
 **Course:** CIV_ENV 374 – Data Science in Urban Systems  
 **Project Type:** Data Analysis + Machine Learning + Fairness Evaluation  
 
